@@ -14,7 +14,9 @@ La escala relaciona distancia del mapa con el terreno; los símbolos abstraen el
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2396/actions).
 
